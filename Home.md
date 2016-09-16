@@ -1,5 +1,3 @@
-Welcome to the Source-Code-Inspection wiki!
-
 # TICKET MACHINE - INSPEÇÃO
 # PROF. CALEBE DE PAULA BIANCHINI
 
@@ -11,14 +9,8 @@ sua operação.
 
 ### 1.1 Catálogo dos Atores
 <table>
-<tr>
-    <th>Ator</th>
-    <th>Descrição</th>
-  </tr>
-  <tr>
-    <td>Cliente</td>
-    <td>Usuário da máquina de vender bilhetes</td>
-  </tr>
+<tr>    <th>Ator</th>    <th>Descrição</th>  </tr>
+  <tr>    <td>Cliente</td>    <td>Usuário da máquina de vender bilhetes</td>  </tr>
 </table>
 
 ### 1.2 Diagrama dos Casos de Uso
@@ -26,49 +18,25 @@ sua operação.
 ### 1.3 Especificação dos Casos de Uso
 ### 1.3.1 CSU01 – Inserir dinheiro
 <table>
-<tr>
-    <th>Identificador </th>
-    <td>CSU01</td>
-  </tr>
-  <tr>
-    <th>Nome</th>
-    <td>Inserir dinheiro</td>
-  </tr>
-<tr>
-    <th>Atores</th>
-    <td>Cliente</td>
-  </tr>
-<tr>
-    <th>Sumário </th>
-    <td>Uma quantia de dinheiro é inserida na máquina. É importante
+<tr> <th>Identificador</th> <td>CSU01</td></tr>
+ <tr> <th>Nome</th> <td>Inserir dinheiro</td> </tr>
+<tr>  <th>Atores</th>  <td>Cliente</td>  </tr>
+<tr>    <th>Sumário </th>    
+<td>Uma quantia de dinheiro é inserida na máquina. É importante
 ressaltar que essa quantia sempre é representada por uma única
-nota de papel-moeda</td>
-  </tr>
-<tr>
-    <th>Complexidade </th>
-    <td>Médio</td>
-  </tr>
-<tr>
-    <th>Regras de Negócio</th>
-    <td>N/D</td>
-  </tr>
-<tr>
-    <th>Pré-condições</th>
-    <td>N/D</td>
-  </tr>
-<tr>
-    <th>Pós-condição</th>
-    <td>Inserir dinheiro</td>
-  </tr>
-<tr>
-    <th>Pontos de Inclusão</th>
-    <td>N/D</td>
-  </tr>
-<tr>
-    <th>Pontos de Extensão</th>
-    <td>N/D</td>
-  </tr>
-
-
-
+nota de papel-moeda</td>  </tr>
+<tr>    <th>Complexidade </th>    <td>Médio</td>  </tr>
+<tr>    <th>Regras de Negócio</th>    <td>N/D</td>  </tr>
+<tr>    <th>Pré-condições</th>    <td>N/D</td>  </tr>
+<tr>    <th>Pós-condição</th>    <td>Inserir dinheiro</td>  </tr>
+<tr>    <th>Pontos de Inclusão</th>    <td>N/D</td>  </tr>
+<tr>    <th>Pontos de Extensão</th>    <td>N/D</td>  </tr>
 </table>
+
+<table>
+<tr><th colspan="2"> Fluxo Principal </th></tr>
+<tr> <th>Ações do Ator </th> <th>Ações do Sistema</th></tr>
+<tr> <td> 1. O Cliente insere uma nota de papelmoeda. </td> <td> </td>
+</table>
+
+
