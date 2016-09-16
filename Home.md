@@ -34,4 +34,41 @@ sua operação.
     <th>Nome</th>
     <td>Inserir dinheiro</td>
   </tr>
+<tr>
+    <th>Atores</th>
+    <td>Cliente</td>
+  </tr>
+<tr>
+    <th>Sumário </th>
+    <td>Uma quantia de dinheiro é inserida na máquina. É importante
+ressaltar que essa quantia sempre é representada por uma única
+nota de papel-moeda</td>
+  </tr>
+<tr>
+    <th>Complexidade </th>
+    <td>Médio</td>
+  </tr>
+<tr>
+    <th>Regras de Negócio</th>
+    <td>N/D</td>
+  </tr>
+<tr>
+    <th>Pré-condições</th>
+    <td>N/D</td>
+  </tr>
+<tr>
+    <th>Pós-condição</th>
+    <td>Inserir dinheiro</td>
+  </tr>
+<tr>
+    <th>Pontos de Inclusão</th>
+    <td>N/D</td>
+  </tr>
+<tr>
+    <th>Pontos de Extensão</th>
+    <td>N/D</td>
+  </tr>
+
+
+
 </table>
