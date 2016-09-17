@@ -81,8 +81,8 @@ nota de papel-moeda é inválida.
 <table>
 <tr><th colspan="2"> Fluxo Principal </th></tr>
 <tr> <th>Ações do Ator </th> <th>Ações do Sistema</th></tr>
-<tr> 1. O Cliente solicita impressão do bilhete
-de transporte<td>  </td> <td> </td> </tr>
+<tr> <td> 1. O Cliente solicita impressão do bilhete
+de transporte </td> <td> </td> </tr>
 <tr> <td> </td> <td> 2. O Sistema verifica o saldo e emite o
 bilhete.</td></tr>
 <tr> <td> 3. O sistema informa o saldo atual. Caso
@@ -101,18 +101,31 @@ insuficiente </td> </tr>
 
 <table>
 <tr> <th>Identificador</th> <td>CSU03</td></tr>
- <tr> <th>Nome</th> <td>Solicitar bilhete</td> </tr>
+ <tr> <th>Nome</th> <td>Solicitar troco</td> </tr>
 <tr>  <th>Atores</th>  <td>Cliente</td>  </tr>
 <tr>    <th>Sumário </th>    
-<td>Um único bilhete de transporte é impresso.</td>  </tr>
+<td>O troco é devolvido. Vale ressaltar que o troco também é em
+nota de papel-moeda.</td>  </tr>
 <tr>    <th>Complexidade </th>    <td>Fácil</td>  </tr>
 <tr>    <th>Regras de Negócio</th>    <td>N/D</td>  </tr>
 <tr>    <th>Pré-condições</th>    <td>N/D</td>  </tr>
-<tr>    <th>Pós-condição</th>    <td>Um bilhete é impresso e seu valor é debitado do saldo disponível.</td>  </tr>
+<tr>    <th>Pós-condição</th>    <td>O valor em nota de papel-moeda é devolvido e o saldo
+disponível é zerado</td>  </tr>
 <tr>    <th>Pontos de Inclusão</th>    <td>N/D</td>  </tr>
 <tr>    <th>Pontos de Extensão</th>    <td>N/D</td>  </tr>
 </table>
 
+<table>
+<tr><th colspan="2"> Fluxo Principal </th></tr>
+<tr> <th>Ações do Ator </th> <th>Ações do Sistema</th></tr>
+<tr> <td> 1. O Cliente solicita devolução do saldo
+restante como troco.</td> <td> </td> </tr>
+<tr> <td> </td> <td> 2. O Sistema verifica o saldo e devolve a
+quantidade do saldo em notas de papelmoeda.</td></tr>
+<tr> <td></td> <td>3. O Sistema zera o valor do saldo. </td></tr>
+<tr> <td></td> <td>3. O sistema informa o saldo atual. Caso
+de Uso é encerrado. </td></tr>
+</table>
 
 
 
