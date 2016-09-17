@@ -127,6 +127,19 @@ quantidade do saldo em notas de papelmoeda.</td></tr>
 de Uso é encerrado. </td></tr>
 </table>
 
+### 1.4 Protótipos
+### 1.4.1 Tela principal
+
+## 2 Projeto Orientado a Objetos
+### 2.1 Diagrama de Classes Principal
+
+### 2.2 Diagrama de Classes de interação
+
+### 2.3 Diagrama de Seqüência – Inserir dinheiro
+
+### 2.4 Diagrama de Seqüência – Solicitar bilhete
+
+### 2.5 Diagrama de Seqüência – Solicitar troco
 
 
 
