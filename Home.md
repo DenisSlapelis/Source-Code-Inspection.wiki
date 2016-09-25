@@ -14,7 +14,7 @@ sua operação.
 </table>
 
 ### 1.2 Diagrama dos Casos de Uso
-
+![](http://i.imgur.com/byxpDRy.png)
 ### 1.3 Especificação dos Casos de Uso
 ### 1.3.1 CSU01 – Inserir dinheiro
 <table>
@@ -129,17 +129,17 @@ de Uso é encerrado. </td></tr>
 
 ### 1.4 Protótipos
 ### 1.4.1 Tela principal
-
+![](http://i.imgur.com/Rv8LQSm.png)
 ## 2 Projeto Orientado a Objetos
 ### 2.1 Diagrama de Classes Principal
-
+![](http://i.imgur.com/uL9Swwe.png)
 ### 2.2 Diagrama de Classes de interação
-
+![](http://i.imgur.com/N3Z5QPq.png)
 ### 2.3 Diagrama de Seqüência – Inserir dinheiro
-
+![](http://i.imgur.com/F0kur3N.png)
 ### 2.4 Diagrama de Seqüência – Solicitar bilhete
-
+![](http://i.imgur.com/0kmewQh.png)
 ### 2.5 Diagrama de Seqüência – Solicitar troco
-
+![](http://i.imgur.com/RNwgyQJ.png)
 
 
